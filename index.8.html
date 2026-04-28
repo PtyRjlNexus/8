@@ -1,0 +1,21 @@
+<button onclick="toggleText()">Показати/Сховати</button>
+<p id="text" style="transition: all 0.5s ease;">Я текст</p>
+<p>Інший текст</p>
+
+<script>
+function toggleText() {
+    const textElement = document.getElementById('text');
+    
+    // Зміна тексту згідно примітки
+    textElement.innerText = "Новий текст";
+
+    // Креативне зникнення (прозорість + зміщення)
+    if (textElement.style.opacity === "0") {
+        textElement.style.opacity = "1";
+        textElement.style.transform = "translateX(0)";
+    } else {
+        textElement.style.opacity = "0";
+        textElement.style.transform = "translateX(50px)";
+    }
+}
+</script>

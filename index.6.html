@@ -1,0 +1,12 @@
+<p id="text">Любий текст</p>
+<button onclick="changeStyle()">Натисни</button>
+
+<script>
+function changeStyle() {
+    const randomColor = () => '#' + Math.floor(Math.random()*16777215).toString(16);
+    const p = document.getElementById('text');
+    
+    p.style.color = randomColor();
+    document.body.style.backgroundColor = randomColor();
+}
+</script>

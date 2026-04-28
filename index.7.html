@@ -1,0 +1,20 @@
+<p id="counter">0</p>
+
+<button id="btnMinus">-</button>
+<button id="btnPlus">+</button>
+
+<script>
+const counterDisplay = document.getElementById('counter');
+let count = 0;
+
+// Логіка згідно примітки: + зменшує, - збільшує
+document.getElementById('btnPlus').onclick = () => {
+    count--;
+    counterDisplay.innerText = count;
+};
+
+document.getElementById('btnMinus').onclick = () => {
+    count++;
+    counterDisplay.innerText = count;
+};
+</script>
